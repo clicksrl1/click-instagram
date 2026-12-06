@@ -15,13 +15,13 @@ Il tipo di ogni riga non si cambia. Per aggiungere righe, continua la sequenza d
 | lun 23/11/2026 | grafica 1/3 | Soggiorno in appartamento: cosa sapere | programmato | `2026-11-23_soggiorno-in-appartamento` · 420887047 |
 | gio 26/11/2026 | grafica 2/3 | Tra un ospite e l'altro | programmato | `2026-11-26_tra-un-ospite-e-l-altro` · 420887068 |
 | lun 30/11/2026 | grafica 3/3 | Soggiorni lunghi: perché scegliere un appartamento | programmato | `2026-11-30_soggiorni-lunghi` · 429046789 |
-| gio 03/12/2026 | appartamento B 1/3 | — | servono le foto (richieste il 15/11, il 22/11 e il 29/11) | — |
-| lun 07/12/2026 | appartamento B 2/3 | — | servono le foto (richieste il 15/11, il 22/11 e il 29/11) | — |
-| gio 10/12/2026 | appartamento B 3/3 | — | servono le foto (richieste il 15/11, il 22/11 e il 29/11) | — |
+| gio 03/12/2026 | appartamento B 1/3 | — | non uscito: foto mai arrivate (richieste il 15/11, il 22/11 e il 29/11) | — |
+| lun 07/12/2026 | appartamento B 2/3 | — | servono le foto (richieste il 15/11, il 22/11, il 29/11 e il 06/12) | — |
+| gio 10/12/2026 | appartamento B 3/3 | — | servono le foto (richieste il 15/11, il 22/11, il 29/11 e il 06/12) | — |
 | lun 14/12/2026 | grafica 1/3 | L'annuncio che fa la differenza | programmato | `2026-12-14_annuncio-efficace` · 446583995 |
 | gio 17/12/2026 | grafica 2/3 | Dall'aeroporto a Milano | programmato | `2026-12-17_dall-aeroporto-a-milano` · 446584021 |
-| lun 21/12/2026 | grafica 3/3 | — | da creare | — |
-| gio 24/12/2026 | appartamento C 1/3 | — | servono le foto | — |
+| lun 21/12/2026 | grafica 3/3 | Prima del primo ospite: preparare l'appartamento | programmato | `2026-12-21_prima-del-primo-ospite` · 456585255 |
+| gio 24/12/2026 | appartamento C 1/3 | — | servono le foto (richieste il 06/12) | — |
 | lun 28/12/2026 | appartamento C 2/3 | — | servono le foto | — |
 | gio 31/12/2026 | appartamento C 3/3 | — | servono le foto | — |
 | lun 04/01/2027 | grafica 1/3 | — | da creare | — |

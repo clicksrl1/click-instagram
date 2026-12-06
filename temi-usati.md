@@ -34,6 +34,9 @@ Non ripetere questi temi. Aggiungi qui ogni nuovo tema subito dopo averlo progra
 - L'annuncio che fa la differenza: foto e descrizione, CIN negli annunci di affitto breve (proprietari)
 - Dall'aeroporto a Milano: Malpensa Express da Malpensa, M4 da Linate (ospiti)
 
+## Caroselli programmati a dicembre 2026 (21 dicembre)
+- Prima del primo ospite: dotazioni dell'appartamento, rilevatori di gas e CO ed estintori previsti dalla legge (proprietari)
+
 ## Idee non ancora usate
 Ospiti: viaggiare per lavoro a Milano in appartamento invece che in hotel; un weekend a Milano fuori dai percorsi classici; Rho e dintorni oltre la fiera.
-Proprietari: come preparare l'appartamento per gli ospiti; come funziona la tariffazione dinamica; pulizie e biancheria professionali; perché le recensioni contano; cura e manutenzione dell'immobile.
+Proprietari: come funziona la tariffazione dinamica; pulizie e biancheria professionali; perché le recensioni contano; cura e manutenzione dell'immobile.
