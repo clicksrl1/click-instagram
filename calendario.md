@@ -27,6 +27,6 @@ Il tipo di ogni riga non si cambia. Per aggiungere righe, continua la sequenza d
 | lun 04/01/2027 | grafica 1/3 | — | da creare | — |
 | gio 07/01/2027 | grafica 2/3 | — | da creare | — |
 | lun 11/01/2027 | grafica 3/3 | — | da creare | — |
-| gio 14/01/2027 | appartamento D 1/3 | Rho: zona giorno | da programmare | `2027-01-14_rho-1` |
-| lun 18/01/2027 | appartamento D 2/3 | Rho: camera e bagno | da programmare | `2027-01-18_rho-2` |
-| gio 21/01/2027 | appartamento D 3/3 | Rho: cucina | da programmare | `2027-01-21_rho-3` |
+| gio 14/01/2027 | appartamento D 1/3 | Rho: zona giorno | programmato | `2027-01-14_rho-1` · 468344175 |
+| lun 18/01/2027 | appartamento D 2/3 | Rho: camera e bagno | programmato | `2027-01-18_rho-2` · 468344205 |
+| gio 21/01/2027 | appartamento D 3/3 | Rho: cucina | programmato | `2027-01-21_rho-3` · 468344222 |
