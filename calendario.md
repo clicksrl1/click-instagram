@@ -21,9 +21,9 @@ Il tipo di ogni riga non si cambia. Per aggiungere righe, continua la sequenza d
 | lun 14/12/2026 | grafica 1/3 | L'annuncio che fa la differenza | programmato | `2026-12-14_annuncio-efficace` · 446583995 |
 | gio 17/12/2026 | grafica 2/3 | Dall'aeroporto a Milano | programmato | `2026-12-17_dall-aeroporto-a-milano` · 446584021 |
 | lun 21/12/2026 | grafica 3/3 | Prima del primo ospite: preparare l'appartamento | programmato | `2026-12-21_prima-del-primo-ospite` · 456585255 |
-| gio 24/12/2026 | appartamento C 1/3 | — | servono le foto (richieste il 06/12 e il 13/12) | — |
-| lun 28/12/2026 | appartamento C 2/3 | — | servono le foto (richieste il 06/12 e il 13/12) | — |
-| gio 31/12/2026 | appartamento C 3/3 | — | servono le foto (richieste il 06/12 e il 13/12) | — |
+| gio 24/12/2026 | appartamento C 1/3 | Centro di Milano: zona giorno e cucina | programmato | `2026-12-24_milano-centro-1` · 468325039 |
+| lun 28/12/2026 | appartamento C 2/3 | Centro di Milano: camera e bagno | programmato | `2026-12-28_milano-centro-2` · 468325065 |
+| gio 31/12/2026 | appartamento C 3/3 | Centro di Milano: dettagli e atmosfera | programmato | `2026-12-31_milano-centro-3` · 468325097 |
 | lun 04/01/2027 | grafica 1/3 | — | da creare | — |
 | gio 07/01/2027 | grafica 2/3 | — | da creare | — |
 | lun 11/01/2027 | grafica 3/3 | — | da creare | — |
