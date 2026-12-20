@@ -37,6 +37,10 @@ Non ripetere questi temi. Aggiungi qui ogni nuovo tema subito dopo averlo progra
 ## Caroselli programmati a dicembre 2026 (21 dicembre)
 - Prima del primo ospite: dotazioni dell'appartamento, rilevatori di gas e CO ed estintori previsti dalla legge (proprietari)
 
+## Caroselli programmati a gennaio 2027 (4 e 7 gennaio)
+- Rho, oltre la fiera: Santuario dell'Addolorata e Villa Burba, Museo Storico Alfa Romeo e Il Centro ad Arese (ospiti)
+- Perché le recensioni contano: fiducia di chi prenota, aspettative rispettate, media 4,8 su 5 (proprietari)
+
 ## Idee non ancora usate
-Ospiti: viaggiare per lavoro a Milano in appartamento invece che in hotel; un weekend a Milano fuori dai percorsi classici; Rho e dintorni oltre la fiera.
-Proprietari: come funziona la tariffazione dinamica; pulizie e biancheria professionali; perché le recensioni contano; cura e manutenzione dell'immobile.
+Ospiti: viaggiare per lavoro a Milano in appartamento invece che in hotel; un weekend a Milano fuori dai percorsi classici.
+Proprietari: come funziona la tariffazione dinamica; pulizie e biancheria professionali; cura e manutenzione dell'immobile.
