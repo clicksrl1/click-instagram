@@ -26,10 +26,13 @@ Il tipo di ogni riga non si cambia. Per aggiungere righe, continua la sequenza d
 | gio 31/12/2026 | appartamento C 3/3 | Centro di Milano: dettagli e atmosfera | programmato | `2026-12-31_milano-centro-3` · 468325097 |
 | lun 04/01/2027 | grafica 1/3 | Rho, oltre la fiera | programmato | `2027-01-04_rho-oltre-la-fiera` · 477208333 |
 | gio 07/01/2027 | grafica 2/3 | Perché le recensioni contano | programmato | `2027-01-07_perche-le-recensioni-contano` · 477208347 |
-| lun 11/01/2027 | grafica 3/3 | — | da creare | — |
+| lun 11/01/2027 | grafica 3/3 | Il giorno della partenza | programmato | `2027-01-11_il-giorno-della-partenza` · 488436710 |
 | gio 14/01/2027 | appartamento D 1/3 | Rho: zona giorno | programmato | `2027-01-14_rho-1` · 468344175 |
 | lun 18/01/2027 | appartamento D 2/3 | Rho: camera e bagno | programmato | `2027-01-18_rho-2` · 468344205 |
 | gio 21/01/2027 | appartamento D 3/3 | Rho: cucina | programmato | `2027-01-21_rho-3` · 468344222 |
 | lun 25/01/2027 | grafica 1/3 | — | da creare | — |
 | gio 28/01/2027 | grafica 2/3 | — | da creare | — |
 | lun 01/02/2027 | grafica 3/3 | — | da creare | — |
+| gio 04/02/2027 | appartamento E 1/3 | — | foto da ricevere | — |
+| lun 08/02/2027 | appartamento E 2/3 | — | foto da ricevere | — |
+| gio 11/02/2027 | appartamento E 3/3 | — | foto da ricevere | — |

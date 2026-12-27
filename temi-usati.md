@@ -41,6 +41,9 @@ Non ripetere questi temi. Aggiungi qui ogni nuovo tema subito dopo averlo progra
 - Rho, oltre la fiera: Santuario dell'Addolorata e Villa Burba, Museo Storico Alfa Romeo e Il Centro ad Arese (ospiti)
 - Perché le recensioni contano: fiducia di chi prenota, aspettative rispettate, media 4,8 su 5 (proprietari)
 
+## Caroselli programmati a gennaio 2027 (11 gennaio)
+- Il giorno della partenza: ultimo giro della casa, orario di check-out, chiavi, check-out posticipato su disponibilità (ospiti)
+
 ## Idee non ancora usate
 Ospiti: viaggiare per lavoro a Milano in appartamento invece che in hotel; un weekend a Milano fuori dai percorsi classici.
 Proprietari: come funziona la tariffazione dinamica; pulizie e biancheria professionali; cura e manutenzione dell'immobile.
